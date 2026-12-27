@@ -36,19 +36,9 @@ A life simulation set in the fictional Republic of Arden: pick a career at eight
 
 ## 정책 · Policies
 
-- 개인정보처리방침 · Privacy Policy: 개인정보처리방침 — 탱크 월드: 강철의 왕관
+- 개인정보처리방침 · Privacy Policy: [탱크 월드: 강철의 왕관](privacy-tankworld.html)
+- 이용약관 · Terms: [이용약관](terms.html)
 
 ---
-
-## 사업자 정보 · Business Information
-
-| 항목 | 내용 |
-| --- | --- |
-| 상호 | **치킨파이어** |
-| 대표자 | (대표자 이름) |
-| 사업자 등록 번호 | (000-00-00000) |
-| 통신판매업 신고번호 | (제2026-○○○○-00000호) |
-| 사업장 주소 | (사업자등록증 주소) |
-| 이메일 | ad.chickenfire@gmail.com |
 
 © 2026 ChickenFire. All rights reserved.
