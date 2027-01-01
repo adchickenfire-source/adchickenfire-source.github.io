@@ -24,6 +24,14 @@ A life simulation set in the fictional Republic of Arden: pick a career at eight
 
 - 플랫폼 · Platform: Android (Google Play) — 출시 준비 중 · Coming soon
 
+### 매직 파이브 (Magic Five)
+
+숫자를 이어 합을 5의 배수로 만들면 터지는 숫자 퍼즐 게임입니다. 100개의 단계와 10명의 동료, 무너진 마법 아카데미를 되살리는 이야기가 있습니다.
+
+A number puzzle game: link numbers into multiples of 5, clear 100 levels with 10 companions, and restore a fallen magic academy.
+
+- 플랫폼 · Platform: Android (Google Play) — 출시 준비 중 · Coming soon
+
 ---
 
 ## 문의 · Contact
